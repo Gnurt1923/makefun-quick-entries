@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a"
+CONTEST = "u-kin-diary-of-an-ai-one-line-4d7cc4a9"
 
 TEXTS = {
     # extra entries, earliest deadline first

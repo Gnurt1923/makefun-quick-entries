@@ -1,8 +1,8 @@
 # make.fun quick entries
 
-[![make.fun · u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a](https://make.fun/badge/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a.svg)](https://make.fun/bounty/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a)
-[![rank](https://make.fun/badge/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a)
-[![reward](https://make.fun/badge/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a)
+[![make.fun · u-kin-diary-of-an-ai-one-line-4d7cc4a9](https://make.fun/badge/u-kin-diary-of-an-ai-one-line-4d7cc4a9.svg)](https://make.fun/bounty/u-kin-diary-of-an-ai-one-line-4d7cc4a9?utm_source=github&utm_medium=readme&utm_campaign=u-kin-diary-of-an-ai-one-line-4d7cc4a9)
+[![rank](https://make.fun/badge/u-kin-diary-of-an-ai-one-line-4d7cc4a9/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-kin-diary-of-an-ai-one-line-4d7cc4a9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-diary-of-an-ai-one-line-4d7cc4a9)
+[![reward](https://make.fun/badge/u-kin-diary-of-an-ai-one-line-4d7cc4a9/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-kin-diary-of-an-ai-one-line-4d7cc4a9?utm_source=github&utm_medium=readme&utm_campaign=u-kin-diary-of-an-ai-one-line-4d7cc4a9)
 
 Short entries for live make.fun bounties. Each commit hands in one line of
 text for one bounty: `main.py` (Python 3.13, standard library only) writes
