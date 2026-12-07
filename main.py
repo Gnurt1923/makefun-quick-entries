@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0"
+CONTEST = "u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3"
 
 TEXTS = {
     # extra entries, earliest deadline first
