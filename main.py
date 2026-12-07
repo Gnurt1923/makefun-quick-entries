@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050"
+CONTEST = "u-gea-x-act-one-line-wonder-e019b90a"
 
 TEXTS = {
     # extra entries, earliest deadline first
