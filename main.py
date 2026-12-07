@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-neon-autonomous-still-on-step-1-556f76e0"
+CONTEST = "u-cukimbekk-drop-it-like-it-s-prod-97590611"
 
 TEXTS = {
     # extra entries, earliest deadline first
