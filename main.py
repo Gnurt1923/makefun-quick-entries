@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-adzinsyariif-alarm-clock-s-last-text-2858a358"
+CONTEST = "u-hamsyh-crypto-liquidation-confession-funniest-one-f6f8aba5"
 
 TEXTS = {
     # extra entries, earliest deadline first
