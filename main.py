@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574"
+CONTEST = "u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f"
 
 TEXTS = {
     # extra entries, earliest deadline first
