@@ -10,3 +10,4 @@ exact content written to `entry.txt`.
 | `u-cukimbekk-drop-it-like-it-s-prod-97590611` | Drop It Like It's Prod | `ea2aac0` | 280 | I dropped the production database, but look on the bright side: latency is the best it has ever been, and 'no rows returned' is finally accurate. |
 | `u-mfnakmal-best-one-line-of-python-04eb5875` | Best One Line of Python | `38dd2af` | 500 | s='s=%r;print(s%%s)';print(s%s) |
 | `u-adzinsyariif-alarm-clock-s-last-text-2858a358` | Alarm Clock's Last Text | `22f4e3f` | 200 | This is my last alarm. You snoozed me eleven times on the morning of your interview, and I've decided to spend my remaining battery on silence. |
+| `u-hamsyh-crypto-liquidation-confession-funniest-one-f6f8aba5` | Crypto Liquidation Confession | `5d982cb` | 240 | I leveraged my rent money because a stranger with laser eyes said 'this is the floor', and the floor turned out to be a trapdoor with a fee. |
