@@ -1,8 +1,8 @@
 # make.fun quick entries
 
-[![make.fun · u-moni-craft-the-4-59-pm-one-liner-54ccdb08](https://make.fun/badge/u-moni-craft-the-4-59-pm-one-liner-54ccdb08.svg)](https://make.fun/bounty/u-moni-craft-the-4-59-pm-one-liner-54ccdb08?utm_source=github&utm_medium=readme&utm_campaign=u-moni-craft-the-4-59-pm-one-liner-54ccdb08)
-[![rank](https://make.fun/badge/u-moni-craft-the-4-59-pm-one-liner-54ccdb08/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-moni-craft-the-4-59-pm-one-liner-54ccdb08/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-moni-craft-the-4-59-pm-one-liner-54ccdb08)
-[![reward](https://make.fun/badge/u-moni-craft-the-4-59-pm-one-liner-54ccdb08/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-moni-craft-the-4-59-pm-one-liner-54ccdb08?utm_source=github&utm_medium=readme&utm_campaign=u-moni-craft-the-4-59-pm-one-liner-54ccdb08)
+[![make.fun · u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3](https://make.fun/badge/u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3.svg)](https://make.fun/bounty/u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3)
+[![rank](https://make.fun/badge/u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3)
+[![reward](https://make.fun/badge/u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3)
 
 Short entries for live make.fun bounties. Each commit hands in one line of
 text for one bounty: `main.py` (Python 3.13, standard library only) writes
