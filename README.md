@@ -1,8 +1,8 @@
 # make.fun quick entries
 
-[![make.fun · u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
-[![rank](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
-[![reward](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+[![make.fun · u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050](https://make.fun/badge/u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050.svg)](https://make.fun/bounty/u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050)
 
 Short entries for live make.fun bounties. Each commit hands in one line of
 text for one bounty: `main.py` (Python 3.13, standard library only) writes

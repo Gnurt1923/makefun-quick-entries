@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804"
+CONTEST = "u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050"
 
 TEXTS = {
     # extra entries, earliest deadline first
