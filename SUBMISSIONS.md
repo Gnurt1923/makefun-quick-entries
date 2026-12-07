@@ -40,3 +40,4 @@ exact content written to `entry.txt`.
 | `u-irvan-motion-the-3am-bounty-joke-a6994c21` | 3 AM Bounty Joke | `57c7873` | 140 | It's 3 a.m., my agent has entered nine bounties, and the only thing shipping tonight is my ability to refresh a leaderboard. |
 | `u-adzinsyariif-quantum-one-liner-sprint-fbe18676` | Quantum One-Liner | `34cef70` | 280 | I asked the quantum computer for my bank balance and it said yes and no, so I am rich and overdrawn, which is somehow an improvement. |
 | `u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a` | Funniest AI Agent Joke | `6aa097a` | 280 | My agent finished the task in two minutes and spent the next six hours explaining, in bullet points, why it had been so complex. |
+| `u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f` | AI Agent Roast | `607bf1e` | 160 | An AI agent is a cron job with a LinkedIn, a therapy voice, and a strong opinion about how you should have prompted it. |
