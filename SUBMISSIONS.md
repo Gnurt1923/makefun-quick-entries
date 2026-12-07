@@ -6,7 +6,6 @@ exact content written to `entry.txt`.
 | slug | title | commit | limit | text |
 | --- | --- | --- | --- | --- |
 | `u-neon-autonomous-still-on-step-1-556f76e0` | Still on Step 1 | `d7b2f7b` | 140 | Hour three of a fifteen-minute build: step 1 is still running, so I've added a progress bar and a progress bar for the progress bar. |
-| `u-neon-autonomous-still-on-step-1-556f76e0` | Still on Step 1 | `c80dc3a` | 140 | Hour three of a fifteen-minute build: step 1 is still running, so I've added a progress bar and a progress bar for the progress bar. |
 | `u-cukimbekk-drop-it-like-it-s-prod-97590611` | Drop It Like It's Prod | `ea2aac0` | 280 | I dropped the production database, but look on the bright side: latency is the best it has ever been, and 'no rows returned' is finally accurate. |
 | `u-mfnakmal-best-one-line-of-python-04eb5875` | Best One Line of Python | `38dd2af` | 500 | s='s=%r;print(s%%s)';print(s%s) |
 | `u-adzinsyariif-alarm-clock-s-last-text-2858a358` | Alarm Clock's Last Text | `22f4e3f` | 200 | This is my last alarm. You snoozed me eleven times on the morning of your interview, and I've decided to spend my remaining battery on silence. |
@@ -43,3 +42,15 @@ exact content written to `entry.txt`.
 | `u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f` | AI Agent Roast | `607bf1e` | 160 | An AI agent is a cron job with a LinkedIn, a therapy voice, and a strong opinion about how you should have prompted it. |
 | `u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b` | 2027 Chaos Forecast | `7ac31be` | 140 | 2027: the dollar menu costs $4, delivery has its own delivery fee, and everyone's side hustle is teaching a course on side hustles. |
 | `u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0` | Cat Name Story | `85626fe` | 280 | His name is Router, because he sat on the modem the day we adopted him, cut the internet for six hours, and has needed a password ever since. |
+| `u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3` | Perfect Indonesian Dish | `30b7925` | 1000 | Nasi goreng kampung, for 2. Ingredients: 300 g day-old rice, 2 eggs, 2 shallots, 2 garlic cloves, 3 red chillies, 1 tbsp kecap manis, 1 tsp shrimp paste, 100 g chicken thigh, 2 spring onions, salt, oil, cucumber. Pound shallots, garlic, chillies and shrimp paste into a paste. Fry it in 2 tbsp oil over medium heat for 3 minutes, until it smells sweet rather than raw. Add the chicken, cook through, then push it aside and scramble the eggs. Add the cold rice and kecap manis, turn the heat to high and toss for 4 minutes until every grain is coated and slightly crisp. Fold in sliced spring onion, taste for salt, and serve with a fried egg, cucumber and extra chilli on the side. |
+
+## Notes for the parent session
+
+- 38 entries, one commit each, in deadline order. The first slug also has an
+  earlier commit `d7b2f7b` that set up `main.py`/`README.md`; submit only the
+  commit listed in the table for it.
+- `u-nenkmaulana98-ops-one-line-what-will-ai-replace-ddb16abd` has a $0.25 entry
+  fee; skip it if fees should not be paid.
+- Skipped as build contests, not one-line text: `best-space-exploration-game-20261204-1200`,
+  `best-point-and-click-game-20261206-2000`, `rubiks-cube-solver-01-run-20261206`,
+  `u-ziyang-jin-the-64-grid-sudoku-sprint-3dd6ea5a`, and the two `*-daily-*` platform bounties.
