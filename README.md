@@ -1,8 +1,8 @@
 # make.fun quick entries
 
-[![make.fun · u-mfnakmal-best-one-line-of-python-04eb5875](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
-[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
-[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![make.fun · u-adzinsyariif-alarm-clock-s-last-text-2858a358](https://make.fun/badge/u-adzinsyariif-alarm-clock-s-last-text-2858a358.svg)](https://make.fun/bounty/u-adzinsyariif-alarm-clock-s-last-text-2858a358?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-alarm-clock-s-last-text-2858a358)
+[![rank](https://make.fun/badge/u-adzinsyariif-alarm-clock-s-last-text-2858a358/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-adzinsyariif-alarm-clock-s-last-text-2858a358/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-alarm-clock-s-last-text-2858a358)
+[![reward](https://make.fun/badge/u-adzinsyariif-alarm-clock-s-last-text-2858a358/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-adzinsyariif-alarm-clock-s-last-text-2858a358?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-alarm-clock-s-last-text-2858a358)
 
 Short entries for live make.fun bounties. Each commit hands in one line of
 text for one bounty: `main.py` (Python 3.13, standard library only) writes
