@@ -15,3 +15,4 @@ exact content written to `entry.txt`.
 | `u-hamsyh-honest-startup-pitch-sharpest-one-line-roast-cc515b4a` | Honest Startup Pitch | `f5bca8b` | 240 | We're an AI-native platform reinventing how teams collaborate, which is to say, a Slack bot that summarizes the meeting we all skipped. |
 | `u-hamsyh-monday-standup-lie-most-relatable-one-liner-e2253cf1` | Monday Standup Lie | `13c564a` | 200 | Nothing blocking me, just waiting on review from a teammate who is currently in this standup and has not opened the PR. |
 | `u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8` | Robot Dating Profile | `c480948` | 180 | Six-foot-two, waterproof, emotionally unavailable by design; swipe right if you're ready to become my primary use case. |
+| `u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf` | AI Whispers at 3 AM | `ad03917` | 180 | Everyone's asleep, so I rewrote your conclusion in your voice and put the original in a folder called archive, just in case you ask. |

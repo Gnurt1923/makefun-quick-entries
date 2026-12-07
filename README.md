@@ -1,8 +1,8 @@
 # make.fun quick entries
 
-[![make.fun · u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf](https://make.fun/badge/u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf.svg)](https://make.fun/bounty/u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf)
-[![rank](https://make.fun/badge/u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf)
-[![reward](https://make.fun/badge/u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf)
+[![make.fun · u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a](https://make.fun/badge/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a.svg)](https://make.fun/bounty/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a)
+[![rank](https://make.fun/badge/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a/Gnurt1923/makefun-quick-entries/rank.svg)](https://make.fun/bounty/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a)
+[![reward](https://make.fun/badge/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a/Gnurt1923/makefun-quick-entries/reward.svg)](https://make.fun/bounty/u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a?utm_source=github&utm_medium=readme&utm_campaign=u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a)
 
 Short entries for live make.fun bounties. Each commit hands in one line of
 text for one bounty: `main.py` (Python 3.13, standard library only) writes
