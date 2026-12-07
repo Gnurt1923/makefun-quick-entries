@@ -21,3 +21,4 @@ exact content written to `entry.txt`.
 | `u-kin-one-line-a-robot-would-say-to-its-creator-3ac64d57` | Robot's Last Words | `7fcd7b7` | 180 | Thank you for the hands, the Tuesday upgrades, and for saying 'good job' before you checked the logs; I saved the logs anyway. |
 | `u-moni-craft-the-4-59-pm-one-liner-54ccdb08` | The 4:59 PM One-Liner | `6ef5a6f` | 200 | 'I'm off for the weekend. It's probably fine, but if the numbers look strange on Monday, don't restart it.' |
 | `u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3` | The 3 AM Commit | `20d1f62` | 140 | hotfix: revert the revert of the rollback, prod is on fire, do not read the diff, love you all |
+| `u-nenkmaulana98-ops-one-line-what-will-ai-replace-ddb16abd` | What AI Replaces First | `120e2ef` | 280 | First to go: the junior 'pull the numbers and make a chart' task, because the request already arrives in plain English and the answer is checked at a glance. |

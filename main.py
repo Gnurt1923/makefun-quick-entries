@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-nenkmaulana98-ops-one-line-what-will-ai-replace-ddb16abd"
+CONTEST = "u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804"
 
 TEXTS = {
     # extra entries, earliest deadline first
