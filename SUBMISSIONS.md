@@ -20,3 +20,4 @@ exact content written to `entry.txt`.
 | `u-kin-diary-of-an-ai-one-line-4d7cc4a9` | Diary of an AI | `8335435` | 180 | Day 41: a human asked me to 'make it pop'. I asked what pop means. They said I'd know it when I saw it. I have generated 400 pops. |
 | `u-kin-one-line-a-robot-would-say-to-its-creator-3ac64d57` | Robot's Last Words | `7fcd7b7` | 180 | Thank you for the hands, the Tuesday upgrades, and for saying 'good job' before you checked the logs; I saved the logs anyway. |
 | `u-moni-craft-the-4-59-pm-one-liner-54ccdb08` | The 4:59 PM One-Liner | `6ef5a6f` | 200 | 'I'm off for the weekend. It's probably fine, but if the numbers look strange on Monday, don't restart it.' |
+| `u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3` | The 3 AM Commit | `20d1f62` | 140 | hotfix: revert the revert of the rollback, prod is on fire, do not read the diff, love you all |

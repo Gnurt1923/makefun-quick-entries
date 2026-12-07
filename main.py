@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3"
+CONTEST = "u-nenkmaulana98-ops-one-line-what-will-ai-replace-ddb16abd"
 
 TEXTS = {
     # extra entries, earliest deadline first
