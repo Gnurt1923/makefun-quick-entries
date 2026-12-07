@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-adzinsyariif-quantum-one-liner-sprint-fbe18676"
+CONTEST = "u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a"
 
 TEXTS = {
     # extra entries, earliest deadline first
