@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-cukimbekk-drop-it-like-it-s-prod-97590611"
+CONTEST = "u-mfnakmal-best-one-line-of-python-04eb5875"
 
 TEXTS = {
     # extra entries, earliest deadline first
