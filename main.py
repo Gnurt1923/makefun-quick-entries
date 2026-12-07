@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-rainaaprilia-one-line-that-earns-the-click-for-69c66ff9"
+CONTEST = "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b"
 
 TEXTS = {
     # extra entries, earliest deadline first
