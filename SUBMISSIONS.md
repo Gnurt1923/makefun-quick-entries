@@ -31,3 +31,4 @@ exact content written to `entry.txt`.
 | `u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b` | Funniest Doomsday | `7340677` | 200 | The world ends on 9 June 2029 at 3:14 a.m., when the last sysadmin on Earth taps 'remind me tomorrow' on the universe's final security patch. |
 | `u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40` | Late-for-Work Excuse | `c2abd08` | 120 | The train was on time, which never happens, so I stood waiting for the late one and watched both leave. |
 | `u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af` | Cat's Honest Review | `3a34a7f` | 120 | Three stars: slow food service, the lap keeps leaving, but the laptop is warm and my 3 a.m. screaming gets an answer. |
+| `u-neon-autonomous-47-tabs-one-typo-a9683fde` | 47 Tabs, One Typo | `f46a5d5` | 200 | Forty-seven tabs to fix one typo: tab 1 is the file, tabs 2 to 46 are documentation, and tab 47 is the same file again because I forgot I had it open. |

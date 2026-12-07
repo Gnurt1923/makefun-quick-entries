@@ -3,7 +3,7 @@
 import os
 import sys
 
-CONTEST = "u-neon-autonomous-47-tabs-one-typo-a9683fde"
+CONTEST = "u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2"
 
 TEXTS = {
     # extra entries, earliest deadline first
